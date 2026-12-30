@@ -2,7 +2,7 @@
   <img src="https://i.imgur.com/Pi7Lilu.png" alt="Logo Pobreflix" width="360">
   <table>
     <tr>
-      <td><strong>📦 Versão:</strong> <code>v3.0</code></td>
+      <td><strong>📺🍿 Versão:</strong> <code>v3.0</code></td>
     </tr>
   </table>
 
