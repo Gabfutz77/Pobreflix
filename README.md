@@ -1,8 +1,5 @@
 <div align="center">
   <img src="https://i.imgur.com/Pi7Lilu.png" alt="Logo Pobreflix" width="180">
-
-  <h1>Pobreflix</h1>
-
   <table>
     <tr>
       <td><strong>📦 Versão:</strong> <code>v3.0</code></td>
