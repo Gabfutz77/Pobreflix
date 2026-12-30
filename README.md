@@ -1,5 +1,5 @@
 <div align="center">
-  <img src="https://i.imgur.com/ArqDfPC.jpeg" alt="Logo Pobreflix" width="180">
+  <img src="https://i.imgur.com/Pi7Lilu.png" alt="Logo Pobreflix" width="180">
 
   <h1>Pobreflix</h1>
 
